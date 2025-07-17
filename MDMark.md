@@ -1,1 +1,25 @@
-mat-services-org.github.io/API/lib/mdjs/MDMark.js
+MDMark is a JavaScript3 & CSS4 library designed to simplify integration of text, specially MarkDown.
+It provides a new new mark `<MD>` where we can directly insert MarkDown, a MarkDown translator and pre-installed styles.
+
+
+Using Exemple: HTML 
+```MD
+<md>
+# test
+[Everithing's here!](example.com)
+![Images too!]("", )
+</md>
+```
+Result: HTML (Head content not showed.)
+```HTML
+<md>
+<h1>test</h1>
+<a href="https://example.com">Everithing's here!</a>
+<img src="" ></src>
+```
+To that's no more hard than that!
+
+
+- Library link: `https://mat-services-org.github.io/API/lib/mdjs/MDMark.js`
+- [Download library.](https://mat-services-org.github.io/API/lib/mdjs/MDMark.js)
+- [See source code.]()

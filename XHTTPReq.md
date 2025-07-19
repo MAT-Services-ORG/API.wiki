@@ -12,5 +12,5 @@ To obtanin the content of a file and embed it in any elements with the indiqued 
 
 
 - Library link: `https://MAT-Services-ORG.github.io/API/lib/httpreq/HttpReq.js`
-- [Download library.](https://mat-services-org.github.io/API/lib/httpreq/download.js)
+- [Download library.](https://mat-services-org.github.io/API/lib/httpreq/download.html)
 - [See source code.](https://github.com/MAT-Services-ORG/API/blob/main/lib/httpreq/HttpReq.js)

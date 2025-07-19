@@ -1,12 +1,12 @@
 Welcome to MAT API documentation!
 MAT API was originally created to provide templates and improvement to websites.
-To get somes API, go to side bar --->
+To see some APIs, go to side bar --->
 
 # MDMark
+## Description
 MDMark is a JavaScript3 & CSS4 library designed to simplify integration of text, specially MarkDown.
 It provides a new new mark `<MD>` where we can directly insert MarkDown, a MarkDown translator and pre-installed styles.
-
-
+## Example
 Using Exemple: HTML 
 ```MD
 <md>
@@ -23,16 +23,17 @@ Result: HTML (Head content not showed.)
 <img src="" ></src>
 ```
 To that's no more hard than that!
-
-
+## Download / Get
+_Unnecessary with complete API._
 - Library link: `https://mat-services-org.github.io/API/lib/mdmark/MDMark.js`
 - [Download library.](https://mat-services-org.github.io/API/lib/mdmark/download.html)
 - [See source code.](https://github.com/MAT-Services-ORG/API/blob/main/lib/mdmark/example.html)
 
 # XHTTPReq
+## Description
 HTTPreq.js is a JavaScript library designed to simplify xHTTP requests in JS3 projects.
 It provides an easy acces to methods and JavaScript adaptations for adapting it to every requests types.
-
+## Example
 Function: `XHTTPReq(elementId, file, callback)`
 
 Using Exemple: HTML 
@@ -42,7 +43,8 @@ Using Exemple: HTML
 ```
 To obtanin the content of a file and embed it in any elements with the indiqued ID. (Here, EmbedId.)
 
-
+## Download / Get
+_Unnecessary with complete API._
 - Library link: `https://MAT-Services-ORG.github.io/API/lib/httpreq/HttpReq.js`
 - [Download library.](https://mat-services-org.github.io/API/lib/httpreq/download.html)
 - [See source code.](https://github.com/MAT-Services-ORG/API/blob/main/lib/httpreq/HttpReq.js)

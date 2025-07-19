@@ -6,7 +6,7 @@ To see some APIs, go to side bar --->
 ## Description
 Some APIs interest you? So, let install a compilation of all:
 ## Download / Get
-- API link: `https://[mat-services-org.github.io/API/all/1.0.js](https://mat-services-org.github.io/API/all/1.0.js)`
+- API link: `https://mat-services-org.github.io/API/all/1.0.js`
 # MDMark
 ## Description
 MDMark is a JavaScript3 & CSS4 library designed to simplify integration of text, specially MarkDown.

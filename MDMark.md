@@ -20,6 +20,6 @@ Result: HTML (Head content not showed.)
 To that's no more hard than that!
 
 
-- Library link: `https://mat-services-org.github.io/API/lib/mdjs/MDMark.js`
-- [Download library.](https://mat-services-org.github.io/API/lib/mdjs/MDMark.js)
+- Library link: `https://mat-services-org.github.io/API/lib/mdmark/MDMark.js`
+- [Download library.](https://mat-services-org.github.io/API/lib/mdmark/MDMark.js)
 - [See source code.]()

@@ -21,5 +21,5 @@ To that's no more hard than that!
 
 
 - Library link: `https://mat-services-org.github.io/API/lib/mdmark/MDMark.js`
-- [Download library.](https://mat-services-org.github.io/API/lib/mdmark/MDMark.js)
-- [See source code.]()
+- [Download library.](https://mat-services-org.github.io/API/lib/mdmark/download.html)
+- [See source code.](https://github.com/MAT-Services-ORG/API/blob/main/lib/mdmark/example.html)

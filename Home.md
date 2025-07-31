@@ -50,7 +50,7 @@ To obtanin the content of a file and embed it in any elements with the indiqued 
 - [See source code.](https://github.com/MAT-Services-ORG/API/blob/main/lib/httpreq/HttpReq.js)
 # Downloader
 ## Description
-_Implanted in MAT API 1.1_
+_Implanted in MAT API 1.0 INDEV and 1.1_
 Downloader is a simple JavaScript x HTML library with who you can download a file with a simple JavaScript function:
 ```js
 download("https://filetodownload.com", "filename.ex")

@@ -1,12 +1,6 @@
 Welcome to MAT API documentation!
 MAT API was originally created to provide templates and improvement to websites.
-To see some APIs, go to side bar --->
 
-# Complete API
-## Description
-Some APIs interest you? So, let install a compilation of all:
-## Download / Get
-- API link: `https://mat-services-org.github.io/API/all/1.0.js`
 # MDMark
 _Implanted in MAT API 1.0_
 ## Description

@@ -8,6 +8,7 @@ Some APIs interest you? So, let install a compilation of all:
 ## Download / Get
 - API link: `https://mat-services-org.github.io/API/all/1.0.js`
 # MDMark
+_Implanted in MAT API 1.0_
 ## Description
 MDMark is a JavaScript3 & CSS4 library designed to simplify integration of text, specially MarkDown.
 It provides a new new mark `<MD>` where we can directly insert MarkDown, a MarkDown translator and pre-installed styles.
@@ -29,12 +30,13 @@ Result: HTML (Head content not showed.)
 ```
 To that's no more hard than that!
 ## Download / Get
-_Unnecessary with complete API._
+_Implanted in MAT API 1.0_
 - Library link: `https://mat-services-org.github.io/API/lib/mdmark/MDMark.js`
 - [Download library.](https://mat-services-org.github.io/API/lib/mdmark/download.html)
 - [See source code.](https://github.com/MAT-Services-ORG/API/blob/main/lib/mdmark/example.html)
 
 # XHTTPReq
+_Implanted in MAT API 1.0_
 ## Description
 HTTPreq.js is a JavaScript library designed to simplify xHTTP requests in JS3 projects.
 It provides an easy acces to methods and JavaScript adaptations for adapting it to every requests types.
@@ -48,9 +50,18 @@ Using Exemple: HTML
 ```
 To obtanin the content of a file and embed it in any elements with the indiqued ID. (Here, EmbedId.)
 
-## Download / Get
-_Unnecessary with complete API._
+## Download / Get 
 - Library link: `https://MAT-Services-ORG.github.io/API/lib/httpreq/HttpReq.js`
 - [Download library.](https://mat-services-org.github.io/API/lib/httpreq/download.html)
 - [See source code.](https://github.com/MAT-Services-ORG/API/blob/main/lib/httpreq/HttpReq.js)
 # Downloader
+## Description
+_Implanted in MAT API 1.1_
+Downloader is a simple JavaScript x HTML library with who you can download a file with a simple JavaScript function:
+```js
+download("https://filetodownload.com", "filename.ex")
+```
+## Download / Get 
+- Library link: `https://MAT-Services-ORG.github.io/API/lib/downloader/downloader.js`
+- [Download library.](https://mat-services-org.github.io/API/lib/downloader/download.html)
+- [See source code.](https://MAT-Services-ORG.github.io/API/lib/downloader/downloader.js)

@@ -1,6 +1,16 @@
 Welcome to MAT API documentation!
 MAT API was originally created to provide templates and improvement to websites.
 
+# CarouBuilder
+_Implanted in MAT API 2.0_
+## Description
+Build HTML carousels in seconds with some JS functions.
+
+# WinMan
+_Implanted in MAT PAI 2.0_
+## Description
+Ensemble of functions for window management.
+
 # MDMark
 _Implanted in MAT API 1.0_
 ## Description
@@ -30,6 +40,7 @@ _Implanted in MAT API 1.0_
 - [See source code.](https://github.com/MAT-Services-ORG/API/blob/main/lib/mdmark/example.html)
 
 # XHTTPReq
+(Obsolette. Now in WinMan.)
 _Implanted in MAT API 1.0_
 ## Description
 HTTPreq.js is a JavaScript library designed to simplify xHTTP requests in JS3 projects.
@@ -49,6 +60,7 @@ To obtanin the content of a file and embed it in any elements with the indiqued 
 - [Download library.](https://mat-services-org.github.io/API/lib/httpreq/download.html)
 - [See source code.](https://github.com/MAT-Services-ORG/API/blob/main/lib/httpreq/HttpReq.js)
 # Downloader
+(Obsolette. Now in WinMan.)
 ## Description
 _Implanted in MAT API 1.0 INDEV and 1.1_
 Downloader is a simple JavaScript x HTML library with who you can download a file with a simple JavaScript function:

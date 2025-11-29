@@ -7,7 +7,7 @@ _Implanted in MAT API 2.0_
 Build HTML carousels in seconds with some JS functions.
 
 # WinMan
-_Implanted in MAT PAI 2.0_
+_Implanted in MAT API 2.0_
 ## Description
 Ensemble of functions for window management.
 

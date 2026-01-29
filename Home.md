@@ -35,8 +35,8 @@ Result: HTML (Head content not showed.)
 To that's no more hard than that!
 ## Download / Get
 _Implanted in MAT API 1.0_
-- Library link: `https://mat-services-org.github.io/API/lib/mdmark/MDMark.js`
-- [Download library.](https://mat-services-org.github.io/API/lib/mdmark/download.html)
+- Library link: `https://api.mat-services.freeddns.org/lib/mdmark/MDMark.js`
+- [Download library.](https://api.mat-services.freeddns.org/lib/mdmark/download.html)
 - [See source code.](https://github.com/MAT-Services-ORG/API/blob/main/lib/mdmark/example.html)
 
 # XHTTPReq
@@ -56,8 +56,8 @@ Using Exemple: HTML
 To obtanin the content of a file and embed it in any elements with the indiqued ID. (Here, EmbedId.)
 
 ## Download / Get 
-- Library link: `https://MAT-Services-ORG.github.io/API/lib/httpreq/HttpReq.js`
-- [Download library.](https://mat-services-org.github.io/API/lib/httpreq/download.html)
+- Library link: `https://api.mat-services.freeddns.org/lib/httpreq/HttpReq.js`
+- [Download library.](https://api.mat-services.freeddns.org/lib/httpreq/download.html)
 - [See source code.](https://github.com/MAT-Services-ORG/API/blob/main/lib/httpreq/HttpReq.js)
 # Downloader
 (Obsolette. Now in WinMan.)
@@ -68,12 +68,12 @@ Downloader is a simple JavaScript x HTML library with who you can download a fil
 download("https://filetodownload.com", "filename.ex")
 ```
 ## Download / Get 
-- Library link: `https://MAT-Services-ORG.github.io/API/lib/MUI/MUI.js`
-- [Download library.](https://mat-services-org.github.io/API/lib/MUI/download.html)
-- [See source code.](https://MAT-Services-ORG.github.io/API/lib/MUI/MUI.js)
+- Library link: `https://api.mat-services.freeddns.org/lib/MUI/MUI.js`
+- [Download library.](https://api.mat-services.freeddns.org/lib/MUI/download.html)
+- [See source code.](https://api.mat-services.freeddns.org/lib/MUI/MUI.js)
 # MAT UI (indev)
 Restoration of old functionalities and improvements.
 ## Download / Get 
-- Library link: `https://MAT-Services-ORG.github.io/API/lib/downloader/downloader.js`
-- [Download library.](https://mat-services-org.github.io/API/lib/downloader/download.html)
-- [See source code.](https://MAT-Services-ORG.github.io/API/lib/downloader/downloader.js)
+- Library link: `https://api.mat-services.freeddns.org/lib/downloader/downloader.js`
+- [Download library.](https://api.mat-services.freeddns.org/lib/downloader/download.html)
+- [See source code.](https://api.mat-services.freeddns.org/lib/downloader/downloader.js)

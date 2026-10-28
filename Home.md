@@ -1,5 +1,5 @@
 Welcome to MAT API documentation!
-MAT API was originally created to provide templates and improvement to websites.
+MAT JS API provide templates and utilities for websites creation.
 
 # CarouBuilder
 _Implanted in MAT API 2.0_
